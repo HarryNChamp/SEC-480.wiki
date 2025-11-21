@@ -10,4 +10,18 @@ Using metasploit and the exploit script, I made my own exploitation script that 
 
 <img width="899" height="1120" alt="image" src="https://github.com/user-attachments/assets/95a58dd5-a8b9-44eb-88bd-a3456547741e" />
 
+After running a whoami and a ls a ran a lsb_release to get the linux standard base release
+<img width="556" height="385" alt="image" src="https://github.com/user-attachments/assets/c7e460b5-6fe4-4bed-8795-38bd35560d67" />
+
+Root and user flags:
+<img width="412" height="46" alt="image" src="https://github.com/user-attachments/assets/6f8cbd03-f930-4287-8fb8-174ad79f9e95" />
+<img width="314" height="56" alt="image" src="https://github.com/user-attachments/assets/c3e58f52-0bdd-4587-99b4-dddac6361ced" />
+
+Password hashes:
+<img width="568" height="104" alt="image" src="https://github.com/user-attachments/assets/26bbe557-8d26-4459-a536-ea1a61ff470e" />
+<img width="369" height="68" alt="image" src="https://github.com/user-attachments/assets/a6eb1cbe-27dc-4646-a055-2920e43aa5f1" />
+
+
+
+
 

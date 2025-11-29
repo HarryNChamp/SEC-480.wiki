@@ -11,4 +11,8 @@ Next, we'll set up a proxy to elrond with port forwarding:
 
 <img width="488" height="74" alt="image" src="https://github.com/user-attachments/assets/da2863c5-c4ee-4d81-9792-a2d20a2ac342" />
 
+With this info we see that active directory is being used and that we have to find an admin user. we know that the admin user is most likely using -adm sooooooo:
 
+<img width="572" height="466" alt="image" src="https://github.com/user-attachments/assets/c8071976-eca5-4b9a-99ef-917c57bf9e41" />
+
+bingo! root flag attained
